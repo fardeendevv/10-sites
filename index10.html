@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Discount System</title>
+</head>
+<body>
+
+<h2>Shop Discount</h2>
+
+<script>
+  let amount = Number(prompt("Enter total bill amount"));
+  let customer = prompt("Are you a premium customer? (yes/no)");
+
+  if (amount >= 5000 && customer === "yes") {
+    alert("You get 20% discount");
+  } else {
+    alert("No discount available");
+  }
+</script>
+
+</body>
+</html>

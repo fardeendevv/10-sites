@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Password Checker</title>
+</head>
+<body>
+
+<h2>Password Strength</h2>
+
+<script>
+  let password = prompt("Enter password");
+  let length = password.length;
+
+  if (length >= 8 && length <= 20) {
+    alert("Strong password");
+  } else {
+    alert("Weak password");
+  }
+</script>
+
+</body>
+</html>

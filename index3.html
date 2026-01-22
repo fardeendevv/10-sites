@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Calculator</title>
+</head>
+<body>
+
+<h2>Simple Calculator</h2>
+
+<script>
+  let num1 = Number(prompt("Enter first number"));
+  let num2 = Number(prompt("Enter second number"));
+  let operator = prompt("Enter operator (+, -, *, /)");
+
+  if (operator === "+" || operator === "-" || operator === "*" || operator === "/") {
+
+    if (operator === "+") {
+      alert(num1 + num2);
+    } else if (operator === "-") {
+      alert(num1 - num2);
+    } else if (operator === "*") {
+      alert(num1 * num2);
+    } else {
+      alert(num1 / num2);
+    }
+
+  } else {
+    alert("Invalid operator");
+  }
+</script>
+
+</body>
+</html>
